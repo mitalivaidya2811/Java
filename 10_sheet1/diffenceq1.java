@@ -2,11 +2,11 @@ import java.util.Scanner;
 public class diffenceq1 {
       public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
-        int A=sc.nextInt();
-        int B=sc.nextInt();
-        int C=sc.nextInt();
-        int D=sc.nextInt();
-        int X=(A*B)-(C*D);
+        long A=sc.nextInt();
+        long B=sc.nextInt();
+        long C=sc.nextInt();
+        long D=sc.nextInt();
+        long X=(A*B)-(C*D);
         System.out.println(X);
         sc.close();
       }
