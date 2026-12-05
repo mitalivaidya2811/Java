@@ -1,0 +1,21 @@
+I. What are Functions & Methods? (0:00 - 0:45)
+Function Definition: A function (also known as a method in Java) is a block of reusable code that performs a specific task. It takes some input, does work, and often gives back an output.
+Real-World Analogy: Think of a TV remote button. You press a button (input), the remote sends a signal, and the TV changes the channel (output).
+II. Writing a Function (0:45 - 7:37)
+Key Parts of a Function:
+Return Type: Tells Java what kind of data the function will give back (like an integer or a string). If it returns nothing, we use the keyword void.
+Function Name: A unique name for your code block. It is standard to use camelCase (e.g., calculateSum).
+Arguments: These are the inputs you provide to the function inside parentheses.
+III. Understanding Memory & Stacks (12:22 - 15:42)
+Stack Memory: When you call a function, Java uses a stack to keep track of it.
+Stack Frames: Every time a function is called, a new "frame" is added to the top of the stack. When the function finishes its job, that frame is removed from memory.
+IV. Common Practical Examples (7:40 - 25:30)
+Printing Names: A simple function that takes a string input and displays it.
+Math Functions: Creating functions to perform tasks like finding the sum or product of two numbers.
+Calculating Factorials: Using a loop inside a function to multiply a number 
+ by all integers down to 1 (e.g., 
+).
+Includes an if statement to handle negative numbers by printing an error message.
+V. Difference: Function vs. Method (25:31 - 26:49)
+Function: A block of code called directly on its own.
+Method: A function that is called using an object of a class. This is a core part of Object-Oriented Programming (OOP).
