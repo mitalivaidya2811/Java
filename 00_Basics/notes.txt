@@ -1,0 +1,40 @@
+I. Introduction to Coding (0:00-3:00)
+Programming: A way to provide a set of instructions to a computer to perform tasks.
+Binary Language: Computers are electrical devices that only understand binary, represented as 0 (no current/low voltage) and 1 (current/high voltage).
+High-Level Languages: Languages like Java allow humans to write code in a readable format, which is then converted by a compiler into machine-understandable binary.
+II. Program Logic & Representation (3:00-5:45)
+Flowcharts: A visual method to represent the step-by-step logic and flow of a program.
+Pseudocode: A way to describe the steps of a program using simple, plain English, which serves as a blueprint for the actual code.
+Example: For adding two numbers, the logic involves starting, taking two inputs, calculating the sum, printing the result, and exiting.
+III. Setting Up the Development Environment (5:45-9:25)
+Java Development Kit (JDK): A essential toolkit containing tools required to develop and run Java programs.
+Code Editor (IDE): Software used to write and run code. Recommended options include Visual Studio Code (VS Code), IntelliJ, or Eclipse.
+Installation: Developers can download the JDK and use extensions (like the Coding Pack for Java) to easily set up VS Code on Windows or Mac.
+IV. First Java Program: Hello World (9:25-13:28)
+Class: The fundamental entity in Java; every program must be wrapped inside a class.
+Main Function: A specific block of code defined as public static void main(String args[]). It is the entry point where the program execution starts.
+File Naming: Java files must be saved with the .java extension, matching the class name exactly (e.g., FirstClass.java).
+Printing Output: The command `System.out.println()
+I. Output in Java (0:00:23 - 0:14:06)
+System.out.print(): Used to print text in the console without a new line.
+System.out.println(): Used to print text followed by a new line.
+Escape sequence (\n): Can be used within strings to move to the next line.
+Boilerplate code: Basic code structure required by the editor (e.g., class definition and main function) that serves as a starting point for writing code.
+II. Variables (0:17:33 - 0:24:44)
+Definition: Containers used in memory to store data values. Unlike constants, their values can be reassigned during program execution.
+Memory Allocation: When a variable is declared, a specific block of memory is assigned to it, which is named according to the variable identifier.
+III. Data Types (0:24:45 - 0:32:09)
+Java as a Typed Language: Requires the developer to specify the data type of every variable at the time of declaration.
+Primitive Data Types: Basic types built into Java. There are 8 types including byte, short, char, boolean, int, long, float, and double.
+Non-Primitive Data Types: Customizable types such as String, Class, or Interface.
+IV. User Input (0:35:23 - 0:42:01)
+Scanner Class: Used to take input from the user via the System.in object.
+Input Methods:
+next(): Reads a single token (one word).
+nextLine(): Reads the entire line of input.
+nextInt(): Specifically reads an integer value.
+nextFloat(), nextDouble(): Reads floating-point numbers.
+Memory Usage: When printing variables, removing double quotes allows the program to output the value stored in the memory location rather than printing the variable name itself.
+
+
+
