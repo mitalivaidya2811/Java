@@ -1,0 +1,48 @@
+Loops in Java (0:21)
+Introduction to Loops: Loops are used in programming to repeat a specific task or block of code multiple times, such as printing "Hello World" numerous times (0:47-1:21).
+Types of Loops: Java includes three main types of loops:
+For Loop: Ideal for when the number of iterations is known (1:56).
+While Loop: Executes code as long as a specified condition is true (14:32).
+Do-While Loop: Executes code at least once before checking the condition (16:34).
+For Loop (1:48)
+Syntax: for(initialization; condition; update) { // do something } (1:54).
+Execution Flow: Initialization happens once, followed by checking the condition, executing the code block, and finally updating the counter. This cycle repeats until the condition becomes false (11:42-14:16).
+Infinite Loop: Occurs if there is no terminating condition, which can exhaust system memory (6:43-7:15).
+While Loop (14:23)
+Usage: Similar to the for loop but structured differently. The initialization occurs outside, and the update happens inside the loop body (15:02-15:17).
+Do-While Loop (16:29)
+Usage: Ensures that the code block is executed at least once, even if the initial condition is false (18:04-18:22).
+Syntax Note: Always include a semicolon (;) after the while condition in a do-while loop (21:06).
+Practical Examples
+Print Numbers 0-10: Demonstrated using different loop structures (7:40, 15:33, 18:33).
+Sum of N Natural Numbers: Calculates the sum by maintaining a running total within a loop (21:29-25:35).
+Print Table of a Number: Multiplies the input number by a counter within a loop to display its table efficiently (26:08-28:55).
+I. Solid Rectangle (0:35-10:37)
+Nested Loops: Used to solve 2D patterns, where the outer loop controls the rows and the inner loop controls the columns.
+Logic: An outer loop iterates through the number of rows, while an inner loop iterates through the number of columns to print stars or characters.
+II. Hollow Rectangle (10:38-18:22)
+Boundary Concept: Stars are printed only on the boundaries of the rectangle.
+Condition: A star is printed if the current row is the first or last, or if the current column is the first or last.
+Spaces: Spaces are printed for all other internal cells to maintain the hollow shape.
+III. Half Pyramid (18:23-23:46)
+Row Relation: The number of stars printed in each row corresponds exactly to the current row number.
+Inner Loop Limit: The inner loop runs from 1 to the current row index (i).
+IV. Inverted Half Pyramid (23:47-26:49)
+Logic: The pyramid is flipped so the first row contains the maximum number of stars (n), decreasing by one in each subsequent row.
+Implementation: The outer loop runs in reverse, or the inner loop condition is adjusted to match the inverted structure.
+V. Inverted & Rotated Half Pyramid (26:50-33:44)
+Two-Part Printing: Each row consists of a fixed number of spaces followed by a set number of stars.
+Spaces: Calculated as (n - i) to align the pyramid to the right.
+Stars: Printed based on the current row index (i).
+VI. Half Pyramid with Numbers (33:45-38:20)
+Pattern: Instead of stars, the inner loop prints the current column index (j) for each row.
+Output: Each row displays numbers from 1 up to the current row number.
+VII. Inverted Half Pyramid with Numbers (38:21-44:35)
+Decreasing Sequence: Each row prints numbers starting from 1 up to (n - i + 1).
+Logic: The range of the inner loop depends on the current row number to ensure the pattern shrinks as rows increase.
+VIII. Floyd's Triangle (44:36-48:44)
+Sequential Numbering: Numbers increment continuously across rows.
+Mechanism: A separate counter variable is maintained and incremented after every print statement to ensure consecutive numbers throughout the triangle.
+IX. 0-1 Triangle (48:45-58:25)
+Alternating Pattern: The triangle prints 0s and 1s based on the parity of the sum of the row and column indices (i + j).
+Logic: If (i + j) is even, print 1; if odd, print 0.
