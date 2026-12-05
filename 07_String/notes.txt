@@ -1,0 +1,26 @@
+Java Strings: Overview and Key Concepts (0:01 - 26:07)
+Introduction to Strings (0:01 - 1:17)
+
+Strings are non-primitive data types in Java used to store sequences of characters, from single words to entire essays.
+String is a built-in class in Java; note that the class name is case-sensitive and must be written with a capital 'S'.
+Declaration and Input (1:17 - 5:37)
+
+Declaration: String name = "Tony Stark";
+Input: Use the Scanner class for user input.
+next(): Reads a single token (word).
+nextLine(): Reads an entire line, including spaces.
+Core String Functions (5:37 - 24:22)
+
+Concatenation (+): Joins two or more strings together.
+Length (length()): Returns the number of characters in the string.
+Character Access (charAt(index)): Retrieves the character at a specific position (starts at index 0).
+Comparison (compareTo()): Compares two strings lexicographically.
+Returns a positive value if String1 > String2.
+Returns 0 if strings are equal.
+Returns a negative value if String1 < String2.
+Note: Use compareTo() instead of == for reliable string comparison, as == checks for object reference equality.
+Substrings (substring(start, end)): Extracts a portion of a string. The starting index is inclusive, while the ending index is exclusive (the character at the end index is not included).
+Immutability (24:22 - 26:07)
+
+Strings in Java are immutable. This means once a string object is created, it cannot be changed or modified.
+Any modification requires the creation of a new string object.
