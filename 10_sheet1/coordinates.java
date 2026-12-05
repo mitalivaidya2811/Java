@@ -2,8 +2,8 @@ import java.util.Scanner;
 public class coordinates {
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
-        int X=sc.nextInt();
-        int Y=sc.nextInt();
+        double X=sc.nextDouble();
+        double Y=sc.nextDouble();
           if (X == 0 && Y == 0) {
             System.out.println("Origem");
         } else if (X == 0) {
