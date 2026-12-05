@@ -1,0 +1,18 @@
+Conditional Statements in Java (0:00:23 - 0:25:08)
+Introduction to Conditionals (0:00:23 - 0:02:00)
+
+Conditional statements allow code to execute specific blocks based on whether a condition is true or false.
+Java uses if-else, switch, and break keywords for control flow.
+If-else Statements (0:02:00 - 0:14:10)
+
+Used to perform actions based on logical conditions.
+Syntax: If a condition evaluates to true, the block of code inside the if curly braces runs; otherwise, the else block executes.
+Example: Checking if a user is an adult based on age (18+).
+Logical Operators: Useful for conditions, such as using the modulo operator (%) to determine if a number is even or odd (e.g., num % 2 == 0).
+Else-if: Used when there are multiple conditions to check sequentially. The program checks conditions until it finds one that is true.
+Switch Statements & Break (0:17:10 - 0:24:12)
+
+An alternative to multiple if-else blocks for cleaner code when comparing a single variable against various values.
+Switch: Takes a variable as input and matches it against defined case values.
+Break: Essential keyword used after each case to exit the switch block; without it, the program continues executing subsequent cases (fall-through).
+Default: A special case that executes if no other case matches the input variable.
