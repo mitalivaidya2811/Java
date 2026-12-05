@@ -1,0 +1,23 @@
+Introduction to StringBuilder in Java (0:00-1:08)
+Strings in Java are immutable, meaning once created in memory, they cannot be changed or modified.
+Problem with String Manipulation: Modifying strings (adding/deleting) requires creating a new string object every time, which is time-consuming and inefficient for large operations.
+StringBuilder: A more optimized class in Java specifically designed for frequent string modifications without the performance overhead of traditional string concatenation.
+Memory Management: Strings vs. StringBuilder (1:09-5:52)
+Stack vs. Heap Memory: Variables reside in the stack, while objects (like strings) are stored in the heap.
+Immutability Overhead: When performing operations like str = str + 'h', Java discards the old string object and allocates memory for a brand new one, causing performance degradation in large programs.
+StringBuilder Efficiency: It performs modifications directly in place on the existing object, eliminating the need to repeatedly create new objects in the heap.
+Basic StringBuilder Operations (6:16-14:27)
+Declaration: StringBuilder sb = new StringBuilder("Tony");
+Get Character: Use sb.charAt(index) to retrieve a character at a specific position.
+Set Character: Use sb.setCharAt(index, 'char') to replace a character at a given index.
+Insert: Use sb.insert(index, 'char') to add characters into the middle of the existing sequence.
+Delete: Use sb.delete(start_index, end_index) to remove a specific part of the string (note that the end_index is exclusive).
+Append: Use sb.append("string") to add characters to the end of the current builder without creating new objects.
+Length: Use sb.length() to get the current size of the character sequence.
+Problem Solving: Reversing a String (14:31-23:47)
+Logic: To reverse a string using StringBuilder, iterate up to the middle of the string.
+Swapping: In each iteration, retrieve the character at the front (i) and the back (length - 1 - i), then swap their positions using setCharAt.
+Time Complexity: The algorithm runs in O(n) time because it processes half the string length, which simplifies to linear time.
+Conclusion (23:48-24:31)
+This lecture covers the foundational use of StringBuilder and efficient string reversal.
+The next class will focus on Array Lists to wrap up the basic Java course series.
