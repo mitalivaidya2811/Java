@@ -9,7 +9,7 @@ public class String10 {
                 System.out.println("Good");
             }
             else{
-                System.out.println("bad");
+                System.out.println("Bad");
             }
         }
         sc.close();
