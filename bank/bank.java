@@ -1,4 +1,4 @@
-package bank;
+ package bank;
  class Account{
     public String name;
     protected String email;
